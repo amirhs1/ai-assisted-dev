@@ -223,13 +223,14 @@ gives a commit message's subject and body.
 
 <!-- One row per skill in .agents/skills/. -->
 
-| Skill               | Use when                                 |
-| ------------------- | ---------------------------------------- |
-| `create-branch`     | Starting a change                        |
-| `write-commit`      | Every commit                             |
-| `write-test`        | Adding or changing a test                |
-| `draft-release`     | Never on your own; a person invokes it   |
-| `<name>`            | <>                                       |
+| Skill                    | Use when                                 |
+| ------------------------ | ---------------------------------------- |
+| `create-branch`          | Starting a change                        |
+| `delete-merged-branches` | Asked to clean up merged branches        |
+| `write-commit`           | Every commit                             |
+| `write-test`             | Adding or changing a test                |
+| `draft-release`          | Never on your own; a person invokes it   |
+| `<name>`                 | <>                                       |
 
 Load a task's skill before you start it. Changing a skill means checking every
 file it cites and this table.
