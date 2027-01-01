@@ -2,7 +2,7 @@
 
 Public templates (MIT) for projects that use AI in software development or
 research: an `AGENTS.md`, an AI policy, a disclosure, README and CONTRIBUTING
-sections, a pull request template, seven agent skills, a commit-message
+sections, a pull request template, eight agent skills, a commit-message
 template, and a Claude Code settings file. They accompany a
 guideline published separately; adopters copy and adapt them.
 
@@ -159,14 +159,15 @@ Do these only with the maintainer's explicit approval for that change:
 
 ## Skills
 
-| Skill               | Use when                                     |
-| ------------------- | -------------------------------------------- |
-| `create-branch`     | Starting an assigned change                  |
-| `write-commit`      | Every commit                                 |
-| `open-pull-request` | A change is ready for review                 |
-| `open-issue`        | Asked to file an issue                       |
-| `post-comment`      | Asked to reply or comment                    |
-| `draft-release`     | Never on your own; the maintainer invokes it |
+| Skill                    | Use when                                     |
+| ------------------------ | -------------------------------------------- |
+| `create-branch`          | Starting an assigned change                  |
+| `delete-merged-branches` | Asked to clean up merged branches            |
+| `write-commit`           | Every commit                                 |
+| `open-pull-request`      | A change is ready for review                 |
+| `open-issue`             | Asked to file an issue                       |
+| `post-comment`           | Asked to reply or comment                    |
+| `draft-release`          | Never on your own; the maintainer invokes it |
 
 Load a task's skill before you start it. Changing a skill means checking every
 file it cites and this table.
